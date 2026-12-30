@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f2e9">
+  <meta name="description" content="Acompáñame a celebrar mis quince años. Luisa Fernanda Ortiz Uribe, 22 de mayo de 2027.">
+  <title>Mis 15</title>
+  <link rel="icon" href="assets/images/flor.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="paper">
+    <section class="opening" id="opening" aria-label="Abrir invitación">
+      <img class="opening-flowers top" src="assets/images/ramo-floral.svg" alt="" aria-hidden="true">
+      <img class="opening-flowers bottom" src="assets/images/ramo-floral.svg" alt="" aria-hidden="true">
+      <img class="opening-corner-detail top-detail" src="assets/images/esquinas-doradas.svg" alt="" aria-hidden="true">
+      <img class="opening-corner-detail bottom-detail" src="assets/images/esquinas-doradas.svg" alt="" aria-hidden="true">
+      <div class="opening-content">
+        <p class="eyebrow">Una noche para recordar</p>
+        <h1 class="script opening-name">Luisa</h1>
+        <p class="opening-title">MIS QUINCE AÑOS</p>
+        <button class="envelope-button" id="openInvitation" type="button" aria-label="Presiona el sobre para abrir la invitación">
+          <span class="envelope">
+            <span class="letter"><span>Estás invitado</span><span class="script">Luisa</span></span>
+            <span class="envelope-base"></span><span class="envelope-flap"></span><span class="seal" aria-hidden="true">♡</span>
+          </span>
+        </button>
+        <p class="opening-prompt">Presiona el sobre para abrirlo</p>
+        <p class="opening-date">SÁBADO · 22 · MAYO · 2027</p>
+      </div>
+    </section>
+
+    <main class="invitation" id="invitation" hidden>
+      <header class="hero">
+        <img class="hero-corner-detail" src="assets/images/esquinas-doradas.svg" alt="" aria-hidden="true">
+        <img class="hero-flowers" src="assets/images/ramo-floral.svg" alt="" aria-hidden="true">
+        <p class="eyebrow">Con mucha ilusión te invito a celebrar</p>
+        <h1 class="script hero-name">Luisa</h1>
+        <p class="full-name">LUISA FERNANDA ORTIZ URIBE</p>
+        <p class="section-kicker">MIS QUINCE AÑOS</p>
+        <div class="song-player">
+          <span class="song-medallion" aria-hidden="true">♫</span>
+          <img class="song-bloom song-bloom-left" src="assets/images/ramo-floral.svg" alt="" aria-hidden="true">
+          <img class="song-bloom song-bloom-right" src="assets/images/ramo-floral.svg" alt="" aria-hidden="true">
+          <p class="song-intro">Una canción especial para esta noche</p>
+          <p class="song-track-title">Every Breath You Take <span>· Remastered 2023</span></p>
+          <button class="song-button" id="songButton" type="button" aria-label="Reproducir canción"><span class="song-icon" aria-hidden="true">▶</span></button>
+          <div class="song-progress">
+            <span id="songElapsed">0:00</span>
+            <input id="songSeek" type="range" min="0" max="253" step="1" value="0" aria-label="Avance de la canción">
+            <span id="songDuration">4:13</span>
+          </div>
+          <p class="song-status" id="songStatus" aria-live="polite">La música comenzará al abrir la invitación</p>
+          <audio id="partySong" preload="metadata"><source src="assets/audio/tu-cancion.mp3" type="audio/mpeg"></audio>
+        </div>
+      </header>
+
+      <section class="message section">
+        <p>Hay días que se vuelven recuerdos para toda la vida, y personas que los hacen aún más especiales.</p>
+        <p>Quiero que me acompañes en una noche muy importante y compartas conmigo la alegría de celebrar mis quince años.</p>
+        <strong>¡Te espero!</strong>
+      </section>
+
+      <section class="gallery section childhood-gallery" aria-labelledby="little-gallery-title">
+        <div class="gallery-heading"><span class="gallery-ornament" aria-hidden="true">✦</span><p class="gallery-kicker">Mis primeros recuerdos</p><h2 class="script" id="little-gallery-title">Cuando era pequeña</h2><p>Pequeños momentos que guardo con mucho cariño</p></div>
+        <div class="gallery-track">
+          <figure><img src="assets/images/luisa-pequena-1.jpeg" alt="Luisa de pequeña, con un vestido claro" loading="lazy"><figcaption>Mis primeros pasos</figcaption></figure>
+          <figure><img src="assets/images/luisa-pequena-2.jpeg" alt="Retrato de Luisa cuando era pequeña" loading="lazy"><figcaption>Una sonrisa inolvidable</figcaption></figure>
+          <figure><img src="assets/images/luisa-pequena-3.jpeg" alt="Luisa de pequeña junto a un familiar" loading="lazy"><figcaption>Un momento en familia</figcaption></figure>
+        </div>
+        <div class="dots" aria-label="Elegir foto de pequeña"><button class="dot" type="button" data-slide="0" aria-label="Ver foto 1"></button><button class="dot active" type="button" data-slide="1" aria-label="Ver foto 2"></button><button class="dot" type="button" data-slide="2" aria-label="Ver foto 3"></button></div>
+      </section>
+
+      <section class="date section"><p class="month">Mayo</p><div class="date-row"><span>SÁBADO</span><strong>22</strong><span>2027</span></div></section>
+      <section class="countdown section" aria-labelledby="count-title"><h2 class="script" id="count-title">Faltan</h2><div class="timer" aria-live="polite"><div><b id="days">000</b><small>DÍAS</small></div><i>:</i><div><b id="hours">00</b><small>HORAS</small></div><i>:</i><div><b id="minutes">00</b><small>MINUTOS</small></div><i>:</i><div><b id="seconds">00</b><small>SEGUNDOS</small></div></div><p class="zone">Cuenta regresiva para las 6:00 p. m. · hora de Colombia</p></section>
+
+      <section class="cards section">
+        <article class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><h2 class="script">Celebremos juntos</h2><div class="event"><b>6:00 p. m.</b><strong>Ceremonia religiosa</strong><span>Iglesia del Parque Principal</span></div><hr><div class="event"><b>7:00 p. m.</b><strong>Celebración</strong><span>Cra. 12 #22-31<br>San Martín, Cesar</span></div><p class="landmark">Cerca del Hospital Álvaro Ramírez</p><a class="gold-button" href="https://www.google.com/maps/search/?api=1&amp;query=Cra.+12+%2322-31%2C+San+Mart%C3%ADn%2C+Cesar%2C+Colombia" target="_blank" rel="noopener noreferrer">VER UBICACIÓN</a></article>
+        <article class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8.5 4 3.5 2 3.5-2 5 3.1-2.7 5.2-2.5-1.4V21H8.7V10.9l-2.5 1.4-2.7-5.2L8.5 4Z"/></svg></span><h2 class="script">Código de vestimenta</h2><p class="sub">Un look especial para compartir esta noche</p><div class="dress">
+          <div class="dress-person"><svg class="dress-icon" viewBox="0 0 72 72" aria-hidden="true"><path d="M12 30c1-4 5-6 10-6l4-12c5-5 15-6 21-1l7 13c4 0 7 2 8 6-15 5-35 5-50 0Z" fill="#d5b766" stroke="#fff8ef" stroke-width="2.4" stroke-linejoin="round"/><path d="M20 25c3-3 29-3 33 0" fill="none" stroke="#70283a" stroke-width="2" stroke-linecap="round"/><path d="M36 43c-5-6-12-5-15-1 2 7 8 10 15 6 7 4 13 1 15-6-3-4-10-5-15 1Z" fill="#70283a" stroke="#f1d89d" stroke-width="1.7" stroke-linejoin="round"/><path d="M20 43c-2 2-2 4 0 6m32-6c2 2 2 4 0 6" fill="none" stroke="#fff8ef" stroke-width="1.6" stroke-linecap="round"/></svg><b>Hombres</b><span>Pantalón negro<br>y buzo blanco</span></div>
+          <i class="dress-divider" aria-hidden="true"></i>
+          <div class="dress-person"><svg class="dress-icon" viewBox="0 0 72 72" aria-hidden="true"><path d="M14 62c2-12 7-19 17-22l5-3 5 3c10 3 15 10 17 22H14Z" fill="#f1d89d" stroke="#fff8ef" stroke-width="2.2" stroke-linejoin="round"/><path d="M24 42c-2-5-3-11-3-17 0-11 6-19 15-19 10 0 16 8 15 19 0 6-1 12-3 17l-5-5H29l-5 5Z" fill="#70283a" stroke="#f1d89d" stroke-width="1.8" stroke-linejoin="round"/><path d="M27 25c0-8 3-13 9-13s9 5 9 13v7c0 8-4 13-9 13s-9-5-9-13v-7Z" fill="#fff8ef" stroke="#d5b766" stroke-width="1.7"/><path d="M26 25c-1-8 2-15 8-17-7 1-13 7-13 16 0 8 1 14 4 19l3-3c-2-4-2-9-2-15Zm20 0c1-8-2-15-8-17 7 1 13 7 13 16 0 8-1 14-4 19l-3-3c2-4 2-9 2-15Z" fill="#70283a"/><path d="M29 53l7 5 7-5" fill="none" stroke="#fff8ef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Mujeres</b><span>Pantalón<br>y blusa blanca</span></div>
+        </div></article>
+        <article class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8H9.5C6.5 8 6.5 3.5 9 3.5 11.4 3.5 12 8 12 8Zm0 0h2.5c3 0 3-4.5.5-4.5C12.6 3.5 12 8 12 8Z"/></svg></span><h2 class="script">Lluvia de sobres</h2><p class="gift">Tu compañía es lo más importante. Si deseas tener un detalle conmigo, recibiré con mucho cariño una lluvia de sobres.</p></article>
+      </section>
+
+      <section class="gallery section current-gallery" aria-labelledby="big-gallery-title">
+        <div class="gallery-heading"><span class="gallery-ornament" aria-hidden="true">✦</span><p class="gallery-kicker">Así soy hoy</p><h2 class="script" id="big-gallery-title">Mis días felices</h2><p>Y los momentos que hacen especial mi presente</p></div>
+        <div class="gallery-track">
+          <figure><img src="assets/images/luisa-grande-1.jpeg" alt="Luisa compartiendo un momento con una amiga" loading="lazy"><figcaption>Junto a quienes quiero</figcaption></figure>
+          <figure><img src="assets/images/luisa-grande-2.jpeg" alt="Luisa celebrando con un regalo de cumpleaños" loading="lazy"><figcaption>Un cumpleaños lleno de cariño</figcaption></figure>
+          <figure><img src="assets/images/luisa-grande-3.jpeg" alt="Luisa abrazando a su gato" loading="lazy"><figcaption>Un abrazo muy especial</figcaption></figure>
+        </div>
+        <div class="dots" aria-label="Elegir foto actual"><button class="dot" type="button" data-slide="0" aria-label="Ver foto 1"></button><button class="dot active" type="button" data-slide="1" aria-label="Ver foto 2"></button><button class="dot" type="button" data-slide="2" aria-label="Ver foto 3"></button></div>
+      </section>
+
+      <section class="closing section">
+        <img class="closing-bloom closing-bloom-left" src="assets/images/ramo-floral.svg" alt="" aria-hidden="true">
+        <img class="closing-bloom closing-bloom-right" src="assets/images/ramo-floral.svg" alt="" aria-hidden="true">
+        <p class="script">Lo mejor de todo será tenerte en mi fiesta</p>
+        <p>Gracias por acompañarme en este momento tan especial.</p>
+        <p>Con cariño, <span class="script">Luisa</span></p>
+        <span class="closing-heart" aria-hidden="true">♥</span>
+      </section>
+      <section class="rsvp section" aria-labelledby="rsvp-title">
+        <img class="rsvp-bloom rsvp-bloom-left" src="assets/images/ramo-floral.svg" alt="" aria-hidden="true">
+        <img class="rsvp-bloom rsvp-bloom-right" src="assets/images/ramo-floral.svg" alt="" aria-hidden="true">
+        <span class="rsvp-flower" aria-hidden="true">✿</span>
+        <h2 class="script" id="rsvp-title">¿Nos acompañas?</h2>
+        <p>Confirma tu asistencia para celebrar juntos.</p>
+        <button class="gold-button rsvp-button" id="confirmRsvp" type="button">CONFIRMAR ASISTENCIA</button>
+      </section>
+      <footer>
+        <img class="footer-bloom footer-bloom-left" src="assets/images/flor.svg" alt="" aria-hidden="true">
+        <img class="footer-bloom footer-bloom-right" src="assets/images/flor.svg" alt="" aria-hidden="true">
+        <img class="footer-flower" src="assets/images/flor.svg" alt="" aria-hidden="true">
+        <p class="footer-date">22 · 05 · 2027</p>
+        <p class="footer-credit">Página realizada por:</p>
+        <nav class="footer-socials" aria-label="Contacto del creador de la página">
+          <a class="footer-social-link" href="https://wa.me/573235770700" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp, +57 323 577 0700">
+            <span class="footer-social-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.1 11.7a8.1 8.1 0 0 1-12 7.1L3 20l1.3-4.8a8.1 8.1 0 1 1 15.8-3.5Z"/><path d="M8.2 7.7c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.5.7c-.2.2-.2.4 0 .6.5.9 1.3 1.6 2.2 2.1.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5-.1.7-.5 1.3-1.1 1.6-.6.3-1.4.3-2.2 0-1.2-.4-2.5-1.2-3.6-2.4-1-1-1.7-2.2-1.9-3.1-.2-.8 0-1.5.3-2.1Z"/></svg></span>
+            <span class="footer-social-copy"><small>WhatsApp</small><strong>+57 323 577 0700</strong></span>
+          </a>
+          <a class="footer-social-link" href="https://instagram.com/josegamer1890" target="_blank" rel="noopener noreferrer" aria-label="Instagram, @josegamer1890">
+            <span class="footer-social-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="instagram-dot" cx="17.7" cy="6.8" r=".9"/></svg></span>
+            <span class="footer-social-copy"><small>Instagram</small><strong>@josegamer1890</strong></span>
+          </a>
+        </nav>
+      </footer>
+    </main>
+  </div>
+
+  <dialog class="thanks-dialog" id="thanksDialog" aria-labelledby="thanksTitle"><button class="dialog-close" id="closeThanks" type="button" aria-label="Cerrar">×</button><span class="thanks-flower" aria-hidden="true">✿</span><h2 class="script" id="thanksTitle">¡Gracias!</h2><p>Gracias, te espero para celebrar mis quince años.</p><a class="gold-button dialog-ok" id="sendRsvp" href="https://wa.me/573159119254?text=%C2%A1Hola%2C%20Luisa!%20Cuenta%20conmigo%3B%20estar%C3%A9%20feliz%20de%20acompa%C3%B1arte%20y%20celebrar%20tus%2015%20a%C3%B1os." target="_blank" rel="noopener noreferrer">ENVIAR</a></dialog>
+  <button class="music-float" id="musicFloat" type="button" aria-label="Pausar canción" hidden><span class="vinyl-disc" aria-hidden="true"><span>♡</span></span><span class="music-notes" aria-hidden="true">♫<i>♪</i><b>♫</b></span></button>
+</body>
+</html>
+

@@ -1,6 +1,7 @@
 :root{--wine:#70283a;--deep:#561d2b;--rose:#bd7880;--gold:#c5a45b;--pale:#ead9a7;--paper:#fbf8f0;--ink:#522c31;--serif:"Cormorant Garamond",Georgia,serif;--script:"Allura","Brush Script MT",cursive}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px;color:var(--ink);background:#eee8e7;font-family:var(--serif)}button,a{font:inherit}.paper{max-width:850px;min-height:100vh;margin:auto;overflow:hidden;background-color:var(--paper);background-image:radial-gradient(ellipse at 18% 14%,#fffD,transparent 40%),radial-gradient(ellipse at 82% 36%,#e0d4be2b,transparent 50%),repeating-linear-gradient(115deg,#81675206 0 1px,transparent 1px 5px);box-shadow:0 10px 48px #4324291f}
-.opening{position:relative;display:grid;min-height:100svh;place-items:center;padding:42px 22px;text-align:center;isolation:isolate;transition:opacity .65s,transform .65s}.opening-flowers{position:absolute;z-index:-1;left:50%;width:min(100%,650px);pointer-events:none;transform:translateX(-50%)}.opening-flowers.top{top:-18px}.opening-flowers.bottom{bottom:-36px;transform:translateX(-50%) rotate(180deg);opacity:.78}.opening-content{width:min(100%,650px);padding:5vh 0 2vh}.eyebrow{margin:0;color:#9e8065;font-size:clamp(.86rem,2.6vw,1.15rem);letter-spacing:.16em;text-transform:uppercase}.script{margin:0;color:var(--wine);font-family:var(--script);font-weight:400;line-height:.9}.opening-name{margin:4px 0;font-size:clamp(6.1rem,22vw,10rem)}.opening-title,.full-name{margin:0;color:var(--wine);font-size:clamp(.9rem,3vw,1.25rem);font-weight:700;letter-spacing:.2em}
+
+{position:relative;display:grid;min-height:100svh;place-items:center;padding:42px 22px;text-align:center;isolation:isolate;transition:opacity .65s,transform .65s}.opening-flowers{position:absolute;z-index:-1;left:50%;width:min(100%,650px);pointer-events:none;transform:translateX(-50%)}.opening-flowers.top{top:-18px}.opening-flowers.bottom{bottom:-36px;transform:translateX(-50%) rotate(180deg);opacity:.78}.opening-content{width:min(100%,650px);padding:5vh 0 2vh}.eyebrow{margin:0;color:#9e8065;font-size:clamp(.86rem,2.6vw,1.15rem);letter-spacing:.16em;text-transform:uppercase}.script{margin:0;color:var(--wine);font-family:var(--script);font-weight:400;line-height:.9}.opening-name{margin:12px 0 4px;font-size:clamp(6.1rem,22vw,10rem)}.opening-title,.full-name{margin:0;color:var(--wine);font-size:clamp(.9rem,3vw,1.25rem);font-weight:700;letter-spacing:.2em}
 .envelope-button{display:block;width:min(90%,510px);margin:clamp(30px,5vh,54px) auto 16px;padding:0;border:0;background:transparent;cursor:pointer;perspective:1100px}.envelope-button:focus-visible,.song-button:focus-visible,.gold-button:focus-visible,.dot:focus-visible{outline:3px solid var(--gold);outline-offset:5px}.envelope{position:relative;display:block;height:clamp(190px,48vw,300px);overflow:hidden;border:1px solid #e0c890b8;background:linear-gradient(145deg,#803448,var(--deep));box-shadow:0 16px 27px #49192638,inset 0 1px #ffffff40;transform-style:preserve-3d}.envelope-base,.envelope-flap,.letter{position:absolute;inset:0}.envelope-base{z-index:2;background:linear-gradient(145deg,#7a2d41,#672336);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}.envelope-flap{z-index:3;height:72%;background:linear-gradient(170deg,#84384d,#652236);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0;transition:transform .8s}.letter{z-index:1;top:10%;right:9%;bottom:auto;left:9%;display:grid;align-content:center;height:82%;padding:12px;border:1px solid #c5a45bcc;background:var(--paper);color:var(--wine);font-size:1.2rem;letter-spacing:.12em;transition:transform .85s}.letter .script{font-size:3.5rem;letter-spacing:0}.seal{position:absolute;z-index:4;top:52%;left:50%;display:grid;width:clamp(52px,13vw,76px);aspect-ratio:1;place-items:center;border:4px double #9a7735;border-radius:50%;color:#8e6c2b;background:radial-gradient(circle at 30% 25%,#fff1af,#d9b755 65%,#b58b35);font:1.6rem Georgia;transform:translate(-50%,-50%);transition:opacity .25s}.opening.is-opening .envelope-flap{z-index:0;transform:rotateX(180deg)}.opening.is-opening .letter{transform:translateY(-62%)}.opening.is-opening .seal{opacity:0}.opening.is-closing{opacity:0;transform:scale(1.035);pointer-events:none}.opening-prompt{font-size:clamp(1rem,3.8vw,1.45rem);margin:0;color:var(--deep)}.opening-date{margin:28px 0 0;color:#9c7750;font-size:.88rem;font-weight:600;letter-spacing:.18em}
 .invitation{padding-bottom:10px;opacity:0;transition:opacity .8s}.invitation.is-visible{opacity:1}.hero{padding:32px 22px 16px;text-align:center}.hero-flowers{display:block;width:min(100%,680px);margin:-14px auto -56px}.hero>*:not(.hero-flowers){position:relative}.hero .eyebrow{margin-top:10px}.hero-name{font-size:clamp(6rem,20vw,9rem)}.full-name{margin-top:5px;font-size:clamp(.79rem,2.7vw,1.13rem)}.section-kicker{margin:10px 0;color:#9c7652;font-size:.83rem;letter-spacing:.24em}.song-player{margin:34px auto 3px}.song-intro{margin:0 0 13px;color:#9a8060;font-size:1.1rem}.song-button{display:grid;width:64px;aspect-ratio:1;margin:auto;place-items:center;border:3px solid #f8dea8d9;border-radius:50%;color:#fff5e9;background:var(--wine);box-shadow:0 4px 12px #561d2b33;cursor:pointer}.song-icon{font:1.35rem Arial}.song-status{min-height:1.25em;margin:10px 0;color:#8c6b59;font-size:.94rem}
 .section{width:min(calc(100% - 38px),620px);margin-right:auto;margin-left:auto}.message{padding:22px 7px 10px;text-align:center}.message p{margin:0 auto 19px;color:var(--deep);font-size:clamp(1.25rem,4.3vw,1.8rem);font-weight:600;line-height:1.25}.message strong{display:block;margin-top:27px;color:var(--wine);font-size:1.5rem}
@@ -242,10 +243,10 @@ footer { position: relative; margin-top: 6px; }
 }
 /* Portada: ramo completo y espacio propio antes del título */
 .opening-flowers.top { top: 0; width: min(88%, 520px); }
-.opening-content { transform: translateY(88px); }
+.opening-content { display:flex; flex-direction:column; align-items:center; text-align:center; margin-inline:auto; transform: translateY(70px); }
 @media (max-width: 430px) {
   .opening-flowers.top { top: 0; width: min(88%, 350px); }
-  .opening-content { transform: translateY(36px); }
+  .opening-content { transform: translateY(24px); }
 }
 /* Papel rosado marfil, textura y detalles que acompañan todo el recorrido */
 .paper {
@@ -1196,4 +1197,104 @@ footer { position: relative; margin-top: 6px; }
 @media (prefers-reduced-motion: reduce) {
   .song-player .song-button { transition: none; }
   .invitation > footer .footer-social-link { transition: none; }
+}
+
+/* Portada: frase y número de quince años */
+.hero .hero-invitation-line {
+  display: block;
+  width: fit-content;
+  margin: 0 auto -58px;
+  transform: translateY(-58px);
+  padding: 0;
+  color: #a77c37;
+  background: transparent;
+  font-family: var(--script);
+  font-size: clamp(2.5rem, 5vw, 3.25rem);
+  line-height: 0.9;
+  letter-spacing: 0.015em;
+  text-transform: none;
+}
+
+.hero .quince-mark {
+  position: relative;
+  isolation: isolate;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  width: min(100%, 660px);
+  margin: -112px auto 0;
+  padding: 0 0 34px;
+}
+
+.hero .quince-mark::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  pointer-events: none;
+  background: url("../assets/images/esquinas-doradas.svg") center / 100% 100% no-repeat;
+  opacity: 0.42;
+}
+
+.hero .quince-number,
+.hero .quince-years {
+  position: relative;
+  z-index: 1;
+  font-family: var(--serif);
+  font-style: normal;
+  color: #bd933d;
+  background: none;
+  -webkit-text-fill-color: #bd933d;
+  -webkit-text-stroke: 0.75px #7f5c26;
+  text-shadow: 0 1px 0 rgba(255, 242, 190, 0.55), 0 3px 5px rgba(70, 28, 61, 0.16);
+}
+
+.hero .quince-number {
+  display: block;
+  font-size: clamp(10.5rem, 28vw, 16rem);
+  font-weight: 700;
+  letter-spacing: -0.09em;
+  line-height: 1;
+}
+
+.hero .quince-years {
+  display: block;
+  margin-top: 30px;
+  font-size: clamp(1.9rem, 4vw, 2.1rem);
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  line-height: 1;
+}
+
+.hero .hero-name {
+  margin-top: 0;
+}
+
+@media (max-width: 430px) {
+  .hero .hero-invitation-line {
+    font-size: 2.5rem;
+    margin-bottom: -38px;
+    transform: translateY(-38px);
+  }
+
+  .hero .quince-mark {
+    width: min(100%, 510px);
+
+    margin-top: -55px;
+    padding-bottom: 29px;
+  }
+
+  .hero .quince-mark::before {
+    inset-inline: -3%;
+    opacity: 0.34;
+  }
+
+  .hero .quince-number {
+    font-size: clamp(9rem, 46vw, 12rem);
+  }
+
+  .hero .quince-years {
+    margin-top: 17px;
+    font-size: 1.9rem;
+  }
 }

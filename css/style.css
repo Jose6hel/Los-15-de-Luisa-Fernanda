@@ -243,10 +243,10 @@ footer { position: relative; margin-top: 6px; }
 }
 /* Portada: ramo completo y espacio propio antes del título */
 .opening-flowers.top { top: 0; width: min(88%, 520px); }
-.opening-content { display:flex; flex-direction:column; align-items:center; text-align:center; margin-inline:auto; transform: translateY(70px); }
+.opening-content { display:flex; flex-direction:column; align-items:center; text-align:center; margin-inline:auto; display:flex; flex-direction:column; align-items:center; text-align:center; margin-inline:auto; transform: translateY(88px); }
 @media (max-width: 430px) {
   .opening-flowers.top { top: 0; width: min(88%, 350px); }
-  .opening-content { transform: translateY(24px); }
+  .opening-content { transform: translateY(36px); }
 }
 /* Papel rosado marfil, textura y detalles que acompañan todo el recorrido */
 .paper {
@@ -1222,7 +1222,7 @@ footer { position: relative; margin-top: 6px; }
   display: grid;
   justify-items: center;
   width: min(100%, 660px);
-  margin: -112px auto 0;
+  margin: -134px auto 0;
   padding: 0 0 34px;
 }
 
@@ -1280,7 +1280,7 @@ footer { position: relative; margin-top: 6px; }
   .hero .quince-mark {
     width: min(100%, 510px);
 
-    margin-top: -55px;
+    margin-top: -77px;
     padding-bottom: 29px;
   }
 

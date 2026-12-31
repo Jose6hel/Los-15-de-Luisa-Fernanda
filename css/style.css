@@ -1298,3 +1298,26 @@ footer { position: relative; margin-top: 6px; }
     font-size: 1.9rem;
   }
 }
+/* Mantén el ramo inferior fuera del sobre mientras se muestra la portada. */
+#opening .opening-content {
+  position: relative;
+  z-index: 1;
+}
+#opening .envelope-button {
+  position: relative;
+  z-index: 5;
+}
+#opening::before,
+#opening::after {
+  display: none;
+}
+#opening .opening-flowers.bottom {
+  display: none;
+}
+body:has(#opening:not(.is-closing)) .paper::after {
+  background-position:
+    right -28px top 14%,
+    right -20px top 39%,
+    right -26px top 68%,
+    right -18px bottom -180px;
+}
